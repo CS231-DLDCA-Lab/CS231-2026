@@ -31,7 +31,7 @@ Thank you for taking CS231 (Digital Logic Design & Computer Architecture) in 202
       <th>Date</th>
       <th>Lab Title</th>
       <!-- <th>Resources</th> -->
-      <th>Weekly Labs</th>
+      <th>Slides</th>
     </tr>
   </thead>
   <tbody>
@@ -40,6 +40,7 @@ Thank you for taking CS231 (Digital Logic Design & Computer Architecture) in 202
       <td>0</td>
       <td>31 July</td>
       <td>Introduction and Setup</td>
+      <td> <a href="slides/Week0.pptx">Slides</a> </td>
     </tr>
     <!-- Block 1: 3 Rows -->
     <tr>
@@ -47,17 +48,17 @@ Thank you for taking CS231 (Digital Logic Design & Computer Architecture) in 202
       <td>07 August</td>
       <td rowspan="3"> Verilog </td>
       <!-- <td rowspan="3"> Verilog Resources</td> -->
-      <td> <a href=""> </a> </td>
+      <td> <a href="slides/Week1-motivation.pptx">Motivation</a>, <a href="slides/Week1-verilog.pptx">Verilog</a> </td>
     </tr>
     <tr>
       <td>2</td>
       <td>14 August</td>
-      <td> <a href=""> </a> </td>
+      <td> <a href="slides/Week2-verilog.pptx">Slides</a>, <a href="slides/assets/twobit-counter.webm">2-bit counter video</a> </td>
     </tr>
     <tr>
       <td>3</td>
       <td>21 August</td>
-      <td> <a href=""> </a> </td>
+      <td> <a href="slides/Week3-verilog.pptx">Slides</a> </td>
     </tr>
     <!-- Block 2: 3 Rows -->
     <tr>
@@ -65,17 +66,17 @@ Thank you for taking CS231 (Digital Logic Design & Computer Architecture) in 202
       <td>28 August</td>
       <td rowspan="3">Assembly</td>
       <!-- <td rowspan="3">Assembly Resources</td> -->
-      <td> <a href=""> </a> </td>
+      <td> <a href="slides/Week4-Assembly.pptx">Slides</a> </td>
     </tr>
     <tr>
       <td>5</td>
       <td>04 September</td>
-      <td> <a href=""> </a> </td>
+      <td> <a href="slides/Week5-Assembly.pptx">Slides</a> </td>
     </tr>
     <tr>
       <td>6</td>
       <td>11 September</td>
-      <td> <a href=""> </a> </td>
+      <td> <a href="slides/Week6-Assembly.pptx">Slides</a> </td>
     </tr>
     <!-- Block 3: 1 Row (Quiz) -->
     <tr>
@@ -89,12 +90,12 @@ Thank you for taking CS231 (Digital Logic Design & Computer Architecture) in 202
       <td>25 September</td>
       <td rowspan="2">Performance</td>
       <!-- <td rowspan="2">Performance Resources</td> -->
-      <td> <a href=""> </a> </td>
+      <td> <a href="slides/Week7-Performance.pptx">Slides</a> </td>
     </tr>
     <tr>
       <td>8</td>
       <td>09 October</td>
-      <td> <a href=""> </a> </td>
+      <td> <a href="slides/Week8-Performance.pptx">Slides</a> </td>
     </tr>
     <!-- Block 5: 2 Rows -->
     <tr>
@@ -102,12 +103,12 @@ Thank you for taking CS231 (Digital Logic Design & Computer Architecture) in 202
       <td>16 October</td>
       <td rowspan="2">Champ-Sim</td>
       <!-- <td rowspan="2">Champ-Sim Resources</td> -->
-      <td> <a href=""> </a> </td>
+      <td> <a href="slides/Week9-Simulator.pptx">Slides</a> </td>
     </tr>
     <tr>
       <td>10</td>
       <td>23 October</td>
-      <td> <a href=""> </a> </td>
+      <td> <a href="slides/Week10-Simulator.pptx">Slides</a> </td>
     </tr>
     <!-- Block 6: 1 Row (Quiz) -->
     <tr>
@@ -120,7 +121,7 @@ Thank you for taking CS231 (Digital Logic Design & Computer Architecture) in 202
       <td>11</td>
       <td>06 November</td>
       <td>Champ-Sim</td>
-      <td> <a href=""> </a> </td>
+      <td> <a href="slides/Week11-TheEnd.pptx">Slides</a> </td>
     </tr>
     <!-- Quiz 3 -->
     <tr>
@@ -132,6 +133,8 @@ Thank you for taking CS231 (Digital Logic Design & Computer Architecture) in 202
 </table>
 
 ### Resourses
+0. [CS231 2025 Labs](https://github.com/sushantpadha/CS231-2025-REFERENCE) : Last year's labs, for reference
+   https://github.com/sushantpadha/CS231-2025-REFERENCE
 1. [Asic-World](https://www.asic-world.com/verilog/index.html) : One Stop for all verilog Resources
 2. [Sutherland HDL Reference](https://sutherland-hdl.com/pdfs/verilog_2001_ref_guide.pdf) : A quick Reference guide
 
